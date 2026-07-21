@@ -1,6 +1,7 @@
 node_modules/
 dist/
-.env
 .expo/
+config.bat
+.env
 .env.*
 !.env.sample
